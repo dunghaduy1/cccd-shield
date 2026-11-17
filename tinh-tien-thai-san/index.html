@@ -895,9 +895,64 @@
           </div>
         </div>
         <p id="toast-checklist" role="status" aria-live="polite" class="hidden text-xs font-semibold text-emerald-700"></p>
-        <p id="inapp-shopee-hint" class="hidden text-xs text-ink-600 bg-white border border-paper-200 rounded-xl px-3.5 py-2.5">
-          <strong class="text-ink-900">Mẹo khi xem từ Threads / Facebook / Zalo:</strong> Nếu bấm "Xem giá" chưa tự chuyển sang app Shopee, chọn dấu <strong>⋯</strong> → <strong>Mở bằng trình duyệt</strong> (Chrome/Safari) để giữ giỏ hàng.
-        </p>
+
+        <!-- MẸO IN-APP BROWSER (MỞ THẲNG APP SHOPEE) -->
+        <div id="inapp-shopee-hint" class="hidden bg-amber-50/90 border border-amber-300 rounded-2xl p-3.5 text-xs text-amber-950 space-y-1 shadow-2xs">
+          <div class="flex items-center gap-2 font-bold text-amber-900">
+            <svg class="w-4 h-4 text-amber-600 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+            <span>Mẹo giữ mã giảm giá &amp; mở thẳng App Shopee:</span>
+          </div>
+          <p class="leading-relaxed pl-6">
+            Khi xem từ <strong>Threads / Facebook / Zalo</strong>, để link tự động nhảy sang <strong>App Shopee</strong> và lưu voucher, hãy bấm vào dấu <strong>⋯</strong> (góc trên bên phải màn hình) ➔ chọn <strong>Mở bằng trình duyệt ngoài</strong> (Safari hoặc Chrome).
+          </p>
+        </div>
+
+        <!-- KHUNG GỢI Ý CHỐT ĐƠN NHANH (MỒI MUA HÀNG < 50K) -->
+        <div class="bg-gradient-to-r from-rose-50 via-pink-50 to-amber-50 border-2 border-brand-200/80 rounded-2xl p-4 sm:p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-black animate-pulse">🔥</span>
+              <h3 class="font-extrabold text-ink-900 text-sm sm:text-base">
+                2 món "quốc dân" dưới 50k mẹ bầu nên chốt trước
+              </h3>
+            </div>
+            <span class="text-[11px] font-bold text-brand-800 bg-brand-100/90 border border-brand-300 px-2.5 py-0.5 rounded-full shrink-0">
+              Shopee Mall chính hãng
+            </span>
+          </div>
+          <p class="text-xs text-ink-600 leading-relaxed">
+            Kinh nghiệm thực tế từ các mẹ đi trước: 2 món này đi đẻ <strong>bắt buộc 100% phải dùng</strong>, giá siêu rẻ chỉ vài chục nghìn. Nên chốt sớm trên Shopee Mall kẻo cận ngày sinh mua vội ở cổng viện vừa đắt gấp đôi vừa thô ráp:
+          </p>
+          <div class="grid sm:grid-cols-2 gap-3 pt-1">
+            <!-- Món 1: Quần lót giấy cotton + BVS Mama -->
+            <div class="bg-white/95 rounded-xl p-3 border border-brand-200 flex items-center justify-between gap-3 shadow-2xs">
+              <div class="min-w-0">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-1.5 py-0.5 rounded">Đồ cho mẹ • ~35k</span>
+                <h4 class="font-bold text-ink-900 text-xs sm:text-sm mt-1 truncate">Quần lót giấy cotton + BVS Mama</h4>
+                <p class="text-[11px] text-ink-500 truncate">Mặc êm đáy 2 lớp, thấm sản dịch cực tốt</p>
+              </div>
+              <a href="https://s.shopee.vn/6L5sEgqbsS" target="_blank" rel="nofollow noopener"
+                 class="shrink-0 bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs px-3 py-2 rounded-xl shadow-sm hover:shadow transition flex items-center gap-1.5 cursor-pointer">
+                <span>Săn Shopee</span>
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+
+            <!-- Món 2: Tã sơ sinh Newborn + Khăn sữa -->
+            <div class="bg-white/95 rounded-xl p-3 border border-brand-200 flex items-center justify-between gap-3 shadow-2xs">
+              <div class="min-w-0">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">Đồ cho bé • ~45k</span>
+                <h4 class="font-bold text-ink-900 text-xs sm:text-sm mt-1 truncate">Tã sơ sinh Newborn &amp; Khăn sữa</h4>
+                <p class="text-[11px] text-ink-500 truncate">Siêu mềm chống hăm, đón bé xuất viện</p>
+              </div>
+              <a href="https://s.shopee.vn/5AtupjOFIw" target="_blank" rel="nofollow noopener"
+                 class="shrink-0 bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs px-3 py-2 rounded-xl shadow-sm hover:shadow transition flex items-center gap-1.5 cursor-pointer">
+                <span>Săn Shopee</span>
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
 
         <div class="grid md:grid-cols-3 gap-5">
           <div class="bg-white rounded-2xl p-5 border border-paper-200 space-y-3.5">
@@ -1710,24 +1765,24 @@
     const CHECKLIST_DATA = {
       baby: [
         { id: 'b1', name: 'Áo sơ sinh cotton (4 - 5 bộ)', url: 'https://s.shopee.vn/AKc0z3J3b6', query: 'ao so sinh cotton' },
-        { id: 'b2', name: 'Tã dán / Tã bỉm sơ sinh NB (1 bịch)', query: 'bim ta so sinh newborn' },
-        { id: 'b3', name: 'Khăn xô tắm & khăn sữa (20 cái)', query: 'khan xo sua so sinh' },
+        { id: 'b2', name: 'Tã dán / Tã bỉm sơ sinh NB (1 bịch)', badge: 'Cần gấp', query: 'bim ta so sinh newborn' },
+        { id: 'b3', name: 'Khăn xô tắm & khăn sữa (20 cái)', badge: 'Thiết yếu', query: 'khan xo sua so sinh' },
         { id: 'b4', name: 'Bao tay, bao chân, mũ đội (3 - 4 bộ)', query: 'bao tay bao chan so sinh' },
         { id: 'b5', name: 'Bình sữa & nước rửa bình', query: 'binh sua so sinh chong sac' },
-        { id: 'b6', name: 'Nước muối sinh lý & gạc rơ lưỡi', query: 'gac ro luoi rang mieng cho be' },
+        { id: 'b6', name: 'Nước muối sinh lý & gạc rơ lưỡi', badge: 'Dùng ngay', query: 'gac ro luoi rang mieng cho be' },
         { id: 'b7', name: 'Chăn ủ kén đón bé xuất viện', query: 'chan u ken so sinh' }
       ],
       mom: [
-        { id: 'm1', name: 'Băng vệ sinh Mama sau sinh (2 gói)', query: 'bang ve sinh mama sau sinh' },
-        { id: 'm2', name: 'Quần lót giấy dùng 1 lần (2 bịch)', query: 'quan lot giay sau sinh' },
+        { id: 'm1', name: 'Băng vệ sinh Mama sau sinh (2 gói)', badge: 'Bắt buộc', query: 'bang ve sinh mama sau sinh' },
+        { id: 'm2', name: 'Quần lót giấy dùng 1 lần (2 bịch)', badge: 'Siêu tiện', query: 'quan lot giay sau sinh' },
         { id: 'm3', name: 'Miếng lót thấm sữa & áo lót cho con bú', query: 'ao lot cho con bu' },
         { id: 'm4', name: 'Máy hút sữa điện đôi', query: 'may hut sua dien doi' },
-        { id: 'm5', name: 'Dung dịch vệ sinh & khăn lau chuyên dụng', query: 'dung dich ve sinh sau sinh' },
+        { id: 'm5', name: 'Dung dịch vệ sinh & khăn lau chuyên dụng', badge: 'Chống viêm', query: 'dung dich ve sinh sau sinh' },
         { id: 'm6', name: 'Vớ chân & mũ trùm giữ ấm khi ra viện', query: 'vo chan sau sinh cho me' }
       ],
       docs: [
-        { id: 'd1', name: 'CCCD gắn chip của mẹ & bố (bản gốc + 2 photo)', query: null },
-        { id: 'd2', name: 'Thẻ BHYT (hoặc app VssID/VNeID)', query: null },
+        { id: 'd1', name: 'CCCD gắn chip của mẹ & bố (bản gốc + 2 photo)', badge: 'Bắt buộc', query: null },
+        { id: 'd2', name: 'Thẻ BHYT (hoặc app VssID/VNeID)', badge: 'Bắt buộc', query: null },
         { id: 'd3', name: 'Sổ khám thai, toàn bộ phiếu siêu âm & xét nghiệm', query: null },
         { id: 'd4', name: 'Tiền tạm ứng viện phí (khoảng 5 - 10 triệu)', query: null }
       ]
@@ -1775,7 +1830,11 @@
 
           const span = document.createElement('span');
           span.className = isChecked ? 'line-through text-ink-500 text-xs leading-snug' : 'text-ink-900 font-medium text-xs leading-snug';
-          span.innerText = item.name;
+          if (item.badge) {
+            span.innerHTML = `${item.name} <span class="inline-block text-[10px] font-bold text-brand-700 bg-brand-50 border border-brand-200/80 px-1.5 py-0.5 rounded ml-1">${item.badge}</span>`;
+          } else {
+            span.innerText = item.name;
+          }
 
           label.appendChild(checkbox);
           label.appendChild(span);
@@ -1786,9 +1845,9 @@
             link.href = targetUrl;
             link.target = '_blank';
             link.rel = 'nofollow noopener';
-            link.setAttribute('aria-label', `Xem giá tham khảo ${item.name} trên Shopee`);
-            link.className = 'text-[11px] text-brand-700 font-semibold hover:underline shrink-0 px-2 py-1 rounded-lg bg-brand-50/70';
-            link.innerText = 'Xem giá ↗';
+            link.setAttribute('aria-label', `Xem giá và mua ${item.name} trên Shopee`);
+            link.className = 'text-[11px] font-bold text-brand-700 hover:text-white bg-brand-50 hover:bg-brand-600 border border-brand-200/90 hover:border-brand-600 shrink-0 px-2.5 py-1 rounded-lg flex items-center gap-1 transition shadow-2xs cursor-pointer';
+            link.innerHTML = '<span>Mua Shopee</span><span class="text-[9px] opacity-75">↗</span>';
             row.appendChild(link);
           }
 
